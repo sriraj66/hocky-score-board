@@ -9,7 +9,7 @@ The Hockey Scoreboard project aims to create a web application that replicates t
 ## Features
 
 - Display of team logos, names, and scores
-- Real-time updates of game progress using AJAX
+- Scoreboard view that refreshes twice a second using AJAX polling
 - Timer functionality with start, pause, reset, and stop options
 - Responsive design for different screen sizes
 - Customizable template themes
@@ -30,11 +30,10 @@ The Hockey Scoreboard project aims to create a web application that replicates t
 
    git clone https://github.com/sriraj66/hocky-score-board.git 
 
-2. Double click:
-  start.bat
+2. On Windows, double-click `start.bat`. On other systems run `pip install django`, then `python run.py`.
 
 
-# Access the application in your web browser at http://[IP}:8000/.
+# Access the application in your web browser at http://[IP]:8000/.
 
 ## Usage
 Customize the team logos: Replace the placeholder team logo images in the static/images/ directory with your own team logo images.
